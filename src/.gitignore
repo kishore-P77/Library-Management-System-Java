@@ -1,0 +1,11 @@
+# Compiled Java files
+*.class
+
+# Build output
+out/
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
